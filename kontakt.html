@@ -1,0 +1,233 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovra Harmoni · Livsveileder</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="icon" type="image/png" href="img/favi.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Marcellus&family=Merienda:wght@300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sintony:wght@400;700&family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-...din_hash..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <section class="mini-nav">
+      <div class="container">
+        <div class="cont-nav">
+          <div class="inf">
+            <div class="tlf">
+              <h5>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:99295769">99295769</a>
+              </h5>
+            </div>
+            <div class="epost">
+              <h5>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:oddlov20@gmail.com">oddlov20@gmail.com</a>
+              </h5>
+            </div>
+          </div>
+          <div class="info-side">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html"><img src="img/logo-lovra.png" alt="" /> </a>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Forside</a>
+            </li>
+            <li class="nav-item">
+              <a href="behandlinger.html" class="nav-link">Behandlinger</a>
+            </li>
+            <li class="nav-item">
+              <a href="meg.html" class="nav-link">Lovra Coaching</a>
+            </li>
+            <li class="nav-item">
+              <a href="aktuelt.html" class="nav-link">Aktuelt</a>
+            </li>
+            <li class="nav-item">
+              <a href="kontakt.html" class="nav-link bg-dark">Kontakt meg</a>
+            </li>
+          </ul>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="form-contact">
+      <div class="container">
+        <div class="grid-form">
+          <div class="form-info">
+            <h2>Heling for kropp og sjel. Ta kontakt!</h2>
+            <div class="top-icon">
+              <div class="content-icon">
+                <i class="fa-regular fa-envelope"></i>
+                <div class="serving">
+                  <h4>oddlov20@gmail.com</h4>
+                </div>
+              </div>
+              <div class="content-icon">
+                <i class="fa-solid fa-phone-volume"></i>
+                <div class="serving">
+                  <h4>+47 99295769</h4>
+                </div>
+              </div>
+              <div class="content-icon">
+                <i class="fa-solid fa-headset"></i>
+                <div class="serving">
+                  <h4>Rask kundeservice</h4>
+                </div>
+              </div>
+              <div class="content-icon">
+                <i class="fa-solid fa-check"></i>
+                <div class="serving">
+                  <h4>Faste priser</h4>
+                </div>
+              </div>
+            </div>
+            <div class="u-txt">
+              <p>
+                Finn ro og balanse hos Lovra Harmoni. Gi deg selv en pause –
+                bestill din helende behandling i dag!
+              </p>
+            </div>
+          </div>
+
+          <div class="form-input" id="contact">
+            <form
+              action="https://formsubmit.io/send/oddlov20@gmail.com"
+              method="POST"
+            >
+              <!-- Redirect etter innsending -->
+              <input
+                type="hidden"
+                name="_redirect"
+                value="https://din-nettside.no/takk"
+              />
+
+              <!-- Skjuler FormSubmit merke -->
+              <input type="hidden" name="_formsubmit_id" value="" />
+
+              <label for="fname">Fullt navn <span>*</span></label>
+              <input type="text" id="fname" name="fullname" required />
+
+              <label for="Phone">Telefonnummer <span>*</span></label>
+              <input type="text" id="fphone" name="phone" required />
+
+              <label for="Email">E-postadresse <span>*</span></label>
+              <input type="email" id="femail" name="email" required />
+
+              <label for="service">Velg behandling <span>*</span></label>
+              <select id="service" name="service" required>
+                <option value="">-- Velg en behandling --</option>
+                <option value="Healing Behandling">Healing Behandling</option>
+                <option value="Akupunktur Behandling">
+                  Akupunktur Behandling
+                </option>
+                <option value="Fjernhealing Behandling">
+                  Fjernhealing Behandling
+                </option>
+                <option value="Lymfedrenasje Behandling">
+                  Lymfedrenasje Behandling
+                </option>
+                <option value="Helkroppsmassasje Behandling">
+                  Helkroppsmassasje Behandling
+                </option>
+                <option value="Infrarød Behandling">Infrarød Behandling</option>
+              </select>
+
+              <label for="subject">Hvordan kan vi hjelpe deg?</label>
+              <textarea
+                name="subject"
+                id="subject"
+                style="height: 200px"
+              ></textarea>
+
+              <input type="submit" value="Send melding" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="cnt-footer">
+          <div class="lft-list">
+            <div class="lgo">
+              <h2>Lovra coaching</h2>
+            </div>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="add">
+              <h4>
+                <i class="fa-solid fa-street-view"></i>Indre Ryfylkeveg 2644,
+                4233 Erfjord
+              </h4>
+              <h4><i class="fa-solid fa-envelope"></i>oddlov20@gmail.com</h4>
+            </div>
+          </div>
+          <div class="lists">
+            <ul>
+              <li>
+                <a href="meg.html">Om meg</a>
+              </li>
+              <li>
+                <a href="kontakt.html">Kontakt</a>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <a href="index.html">Forside</a>
+              </li>
+              <li>
+                <a href="behandlinger.html">Behandlinger</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="u-footer">
+          <div class="cr">
+            <p>
+              Copyright © 2025 Lovri coaching. Alle rettigheter forbeholdes.
+            </p>
+          </div>
+          <div class="pvern">
+            <a href="https://digitalsynlig.no/">
+              <p>Design og utvikling av Digitalsynlig.no</p></a
+            >
+          </div>
+          <div class="vilkår">
+            <p>Vilkår</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="JS/main.js"></script>
+  </body>
+</html>

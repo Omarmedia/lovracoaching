@@ -1,0 +1,502 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovra Harmoni · Livsveileder</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="icon" type="image/png" href="img/favi.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Marcellus&family=Merienda:wght@300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sintony:wght@400;700&family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-...din_hash..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <section class="mini-nav">
+      <div class="container">
+        <div class="cont-nav">
+          <div class="inf">
+            <div class="tlf">
+              <h5>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:99295769">99295769</a>
+              </h5>
+            </div>
+            <div class="epost">
+              <h5>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:oddlov20@gmail.com">oddlov20@gmail.com</a>
+              </h5>
+            </div>
+          </div>
+          <div class="info-side">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html"><img src="img/logo-lovra.png" alt="" /> </a>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Forside</a>
+            </li>
+            <li class="nav-item">
+              <a href="behandlinger.html" class="nav-link current"
+                >Behandlinger</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="meg.html" class="nav-link">Lovra Coaching</a>
+            </li>
+            <li class="nav-item">
+              <a href="aktuelt.html" class="nav-link">Aktuelt</a>
+            </li>
+            <li class="nav-item">
+              <a href="kontakt.html" class="nav-link bg-dark"
+                >Kontakt meg<i class="fa-solid fa-arrow-right-long"></i
+              ></a>
+            </li>
+          </ul>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-cont">
+          <div class="hero-txt animate-on-scroll hidden beh-txt">
+            <h1>Våre behandlinger</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="all-beh">
+      <div class="container">
+        <div class="cont-all">
+          <!-- Healing -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/bhn.png" alt="Healing" />
+              <div class="price-badge">Kr 800,-</div>
+            </div>
+            <div class="bg-hl">
+              <h3>Healing Behandling</h3>
+              <h5>Behandlingstid 55min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Skaper ro og balanse
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Mindre stress, mer
+                energi
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Stimulerer kroppens
+                egen heling
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('healing')">Les mer om behandling</a>
+              </div>
+
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fjernhealing -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/fheal.png" alt="Fjernhealing" />
+              <div class="price-badge">Kr 700,-</div>
+            </div>
+            <div class="bg-hl">
+              <h3>Fjernhealing Behandling</h3>
+              <h5>Behandlingstid 50min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Hjelper uansett hvor du
+                er
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Skaper ro og balanse
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Økt energi og velvære
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('fjernhealing')">Les mer om behandling</a>
+              </div>
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Akupunktur -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/AA.jpg" alt="Akupunktur" />
+              <div class="price-badge">Kr 500,-</div>
+              <!-- Legg inn pris om du har -->
+            </div>
+            <div class="bg-hl">
+              <h3>Akupunktur Behandling</h3>
+              <h5>Behandlingstid 40min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Lindrer smerte naturlig
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Stimulerer kroppens
+                heling
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Reduserer stress og
+                spenninger
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('akupunktur')">Les mer om behandling</a>
+              </div>
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lymfedrenasje -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/lymf.jpg" alt="Lymfedrenasje" />
+              <div class="price-badge">Kr 1200,-</div>
+            </div>
+            <div class="bg-hl">
+              <h3>Lymfedrenasje Behandling</h3>
+              <h5>Behandlingstid 90min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Lindrer smerte naturlig
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Stimulerer kroppens
+                heling
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Reduserer stress og
+                spenninger
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('lymf')">Les mer om behandling</a>
+              </div>
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Massasje -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/mass.png" alt="Massasje" />
+              <div class="price-badge">Kr 800,-</div>
+            </div>
+            <div class="bg-hl">
+              <h3>Helkroppsmassasje Behandling</h3>
+              <h5>Behandlingstid 55min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Løser opp spenninger
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Øker blodsirkulasjonen
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Fremmer mental velvære
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('massasje')">Les mer om behandling</a>
+              </div>
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Infrarød -->
+          <div class="beh-flex">
+            <div class="image-wrapper">
+              <img src="img/5.jpg" alt="Infrarød" />
+              <div class="price-badge">Kr 400,-</div>
+            </div>
+            <div class="bg-hl">
+              <h3>Infrarød Behandling</h3>
+              <h5>Behandlingstid 30min</h5>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Lindrer smerter og
+                stivhet
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Øker blodsirkulasjonen
+              </h6>
+              <h6>
+                <i class="fa-solid fa-circle-check"></i> Støtter avgiftning og
+                forbrenning
+              </h6>
+              <div class="bt">
+                <a onclick="openModal('infra')">Les mer om behandling</a>
+              </div>
+              <div class="bestill-her">
+                <a href="kontakt.html" class="bestill">Bestill behandling</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modalene – teksten er nøyaktig som du sendte -->
+
+    <div id="modal-healing" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('healing')">&times;</span>
+        <h2>Healing Behandling</h2>
+        <div class="img-model">
+          <img src="img/bhn.png" alt="" />
+        </div>
+        <p>
+          Healing er en trygg og skånsom behandlingsform som arbeider med
+          kroppens energisystem for å fremme balanse, indre ro og velvære.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Reduserer stress og angst</li>
+          <li>Støtter immunforsvaret</li>
+          <li>Fremmer bedre søvn og energi</li>
+          <li>Lindrer spenninger og emosjonelle blokkeringer</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          Studier viser at healing kan aktivere det parasympatiske nervesystemet
+          og forbedre livskvaliteten. (Evidence-Based Complementary and
+          Alternative Medicine, 2013)
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-akupunktur" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('akupunktur')">&times;</span>
+        <h2>Akupunktur Behandling</h2>
+        <div class="img-model">
+          <img src="img/faceacc.png" alt="" />
+        </div>
+        <p>
+          Akupunktur stimulerer kroppens egne helingsprosesser ved å påvirke
+          energibanene (Qi) i kroppen.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Lindrer smerter og migrene</li>
+          <li>Reduserer stress og søvnvansker</li>
+          <li>Støtter hormonbalanse og fertilitet</li>
+          <li>Hjelper fordøyelsen og energinivået</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          NIH og WHO anbefaler akupunktur for en rekke helseplager. Studier
+          viser effekt på smerte, søvn og velvære.
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-fjernhealing" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('fjernhealing')">&times;</span>
+        <h2>Fjernhealing Behandling</h2>
+        <div class="img-model">
+          <img src="img/fheal.png" alt="" />
+        </div>
+        <p>
+          Fjernhealing overfører energi uten fysisk kontakt, og kan gjennomføres
+          uansett avstand.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Reduserer stress og angst</li>
+          <li>Støtter kroppens selvhelbredelse</li>
+          <li>Gir dyp mental ro og balanse</li>
+          <li>Kan utføres hjemme i trygge omgivelser</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          Flere studier viser effekt på angst, smerte og generell livskvalitet.
+          (Journal of Evidence-Based Complementary and Alternative Medicine)
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-infra" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('infra')">&times;</span>
+        <h2>Infrarød Behandling</h2>
+        <div class="img-model">
+          <img src="img/infra.png" alt="" />
+        </div>
+        <p>
+          Infrarød varme trenger dypt inn i vevet og øker blodsirkulasjonen, som
+          kan lindre smerter og betennelser.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Økt sirkulasjon</li>
+          <li>Redusert smerte og muskelstivhet</li>
+          <li>Bedre avgiftning</li>
+          <li>Forbedret søvn og avspenning</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          Studier viser infrarød terapi forbedrer sirkulasjon, lindrer smerte og
+          reduserer inflammasjon. (Clinical Rheumatology, 2009)
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-lymf" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('lymf')">&times;</span>
+        <h2>Lymfedrenasje Behandling</h2>
+        <div class="img-model">
+          <img src="img/lymf.jpg" alt="" />
+        </div>
+        <p>
+          Lymfedrenasje stimulerer lymfesystemet og hjelper kroppen å skille ut
+          avfallsstoffer, redusere hevelse og støtte immunforsvaret.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Redusert væskeansamling</li>
+          <li>Bedre sirkulasjon</li>
+          <li>Støtter immunforsvaret</li>
+          <li>Forebygger hevelse etter operasjon eller skade</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          Effekt dokumentert på ødem og sirkulasjon (Journal of Lymphology,
+          2015).
+        </p>
+      </div>
+    </div>
+
+    <div id="modal-massasje" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('massasje')">&times;</span>
+        <h2>Helkroppsmassasje</h2>
+        <div class="img-model">
+          <img src="img/mass.png" alt="" />
+        </div>
+        <p>
+          Massasje løsner muskelspenninger, stimulerer blodsirkulasjonen og gir
+          mental ro og avslapning.
+        </p>
+        <h3>Fordeler:</h3>
+        <ul>
+          <li>Lindrer stivhet og smerte</li>
+          <li>Bedrer blodsirkulasjonen</li>
+          <li>Gir dyp avspenning</li>
+          <li>Støtter stressmestring</li>
+        </ul>
+        <h3>Vitenskapelig bakgrunn:</h3>
+        <p>
+          Massasje har dokumentert effekt på smertereduksjon, stress og
+          søvnkvalitet. (International Journal of Therapeutic Massage &
+          Bodywork, 2011)
+        </p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="cnt-footer">
+          <div class="lft-list">
+            <div class="lgo">
+              <h2>Lovra coaching</h2>
+            </div>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+          <div class="lists">
+            <ul>
+              <li>
+                <a href="meg.html">Om meg</a>
+              </li>
+              <li>
+                <a href="kontakt.html">Kontakt</a>
+              </li>
+            </ul>
+            <ul>
+              <li>
+                <a href="index.html">Forside</a>
+              </li>
+              <li>
+                <a href="behandlinger.html">Behandlinger</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="u-footer">
+          <div class="cr">
+            <p>
+              Copyright © 2025 Lovri coaching. Alle rettigheter forbeholdes.
+            </p>
+          </div>
+          <div class="pvern">
+            <a href="https://digitalsynlig.no/">
+              <p>Design og utvikling av Digitalsynlig.no</p></a
+            >
+          </div>
+          <div class="vilkår">
+            <p>Vilkår</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function openModal(id) {
+        document.getElementById(`modal-${id}`).style.display = "block";
+      }
+
+      function closeModal(id) {
+        document.getElementById(`modal-${id}`).style.display = "none";
+      }
+
+      window.onclick = function (event) {
+        const modals = document.querySelectorAll(".modal");
+        modals.forEach((modal) => {
+          if (event.target === modal) {
+            modal.style.display = "none";
+          }
+        });
+      };
+    </script>
+
+    <script src="JS/main.js"></script>
+  </body>
+</html>
